@@ -13,8 +13,19 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "TELBAT",
-  description: "Sécurité électronique et électricité du bâtiment en RDC",
+  title: "TELBAT - Sécurité électronique en RDC | Vidéosurveillance, alarme, contrôle d’accès",
+  description:
+    "TELBAT installe des systèmes de vidéosurveillance, alarme intrusion, contrôle d’accès et sécurité incendie pour résidences, entreprises et sites sensibles en RDC. Intervention à Kinshasa et sur toute la République Démocratique du Congo.",
+  keywords: [
+    "sécurité électronique RDC",
+    "vidéosurveillance Kinshasa",
+    "alarme intrusion RDC",
+    "contrôle d’accès Kinshasa",
+    "sécurité incendie RDC",
+    "installation caméra Kinshasa",
+    "sécurité électronique République Démocratique du Congo",
+    "gestion des ouvrants RDC",
+  ],
   icons: {
     icon: "/favicon.ico",
   },
