@@ -80,11 +80,11 @@ export default function TelbatWebsite() {
             Sécurité électronique pour résidences, entreprises, chantiers et sites sensibles
           </div>
           <h1 className="max-w-4xl text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">
-            Sécurité électronique en RDC : vidéosurveillance, alarme et contrôle d’accès pour résidences et entreprises
-          </h1>
+  Sécurité électronique en RDC pour résidences et entreprises : vidéosurveillance, alarme et contrôle d’accès
+</h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-600">
-            TELBAT conçoit, installe et maintient des systèmes de vidéosurveillance, détection intrusion, contrôle d’accès et sécurité incendie sur toute la République Démocratique du Congo.
-          </p>
+  Intervention à Kinshasa et sur toute la République Démocratique du Congo. Devis gratuit sous 24h pour résidences, immeubles, commerces, entreprises et sites sensibles.
+</p>
 
           <div className="mt-6 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 text-sm leading-6 text-slate-700">
             <span className="font-semibold text-slate-950">Ils nous font confiance :</span> Banque mondiale • BCDC • Equity • Ambassades
