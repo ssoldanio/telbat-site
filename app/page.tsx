@@ -25,6 +25,20 @@ export default function TelbatWebsite() {
     "Ambassade du Canada",
   ];
 
+  const clientTypes = [
+    "Résidences et villas",
+    "Immeubles et bureaux",
+    "Banques et institutions",
+    "Sites industriels et chantiers",
+  ];
+
+  const differentiators = [
+    "Expérience sur des sites critiques en RDC",
+    "Ancien Directeur Technique chez Congo Surveillance",
+    "Maîtrise complète : électricité du bâtiment + sécurité électronique",
+    "Approche orientée fiabilité, continuité de service et lisibilité des installations",
+  ];
+
   return (
     <div className="min-h-screen bg-white text-slate-900">
       <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
@@ -66,23 +80,14 @@ export default function TelbatWebsite() {
             Sécurité électronique pour résidences, entreprises, chantiers et sites sensibles
           </div>
           <h1 className="max-w-4xl text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">
-            Protégez vos résidences et vos bâtiments avec des solutions fiables, modernes et adaptées au terrain.
+            Sécurisez vos résidences, entreprises et sites sensibles avec un expert reconnu en RDC
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-600">
-            TELBAT conçoit, installe et maintient des systèmes de vidéosurveillance, détection intrusion, contrôle d’accès, gestion des ouvrants et sécurité incendie sur toute la République Démocratique du Congo.
+            TELBAT conçoit, installe et maintient des systèmes de vidéosurveillance, détection intrusion, contrôle d’accès et sécurité incendie sur toute la République Démocratique du Congo.
           </p>
 
-          <div className="mt-8 grid gap-3 sm:grid-cols-2">
-            {[
-              "Solutions pour villas, résidences, immeubles, commerces et sites techniques",
-              "Expertise issue de projets bancaires, institutionnels et diplomatiques majeurs",
-              "Intervention sur toute la RDC",
-              "Approche orientée protection, contrôle et continuité d’exploitation",
-            ].map((item) => (
-              <div key={item} className="rounded-2xl border border-slate-200 bg-white px-4 py-4 text-sm leading-6 text-slate-700 shadow-sm">
-                {item}
-              </div>
-            ))}
+          <div className="mt-6 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 text-sm leading-6 text-slate-700">
+            <span className="font-semibold text-slate-950">Ils nous font confiance :</span> Banque mondiale • BCDC • Equity • Ambassades
           </div>
 
           <div className="mt-8 flex flex-wrap gap-4">
@@ -90,14 +95,27 @@ export default function TelbatWebsite() {
               href="https://wa.me/243819779861"
               className="rounded-full bg-red-700 px-6 py-4 font-semibold text-white transition hover:bg-red-800"
             >
-              WhatsApp
+              Demander un devis gratuit sous 24h
             </a>
             <a
               href="tel:+243819779861"
               className="rounded-full border border-slate-300 px-6 py-4 font-semibold text-slate-900 transition hover:border-red-700 hover:text-red-700"
             >
-              Appeler
+              Appeler maintenant
             </a>
+          </div>
+
+          <div className="mt-8 grid gap-3 sm:grid-cols-2">
+            {[
+              "Solutions pour villas, immeubles, entreprises et sites techniques",
+              "Expertise issue de projets bancaires et institutionnels majeurs",
+              "Intervention rapide sur toute la RDC",
+              "Installations fiables, durables et adaptées au terrain",
+            ].map((item) => (
+              <div key={item} className="rounded-2xl border border-slate-200 bg-white px-4 py-4 text-sm leading-6 text-slate-700 shadow-sm">
+                {item}
+              </div>
+            ))}
           </div>
         </div>
 
@@ -105,7 +123,7 @@ export default function TelbatWebsite() {
           <img
             src={images.heroResidential}
             alt="Résidence moderne sécurisée avec caméra et contrôle d’accès"
-            className="h-full min-h-[460px] w-full object-cover"
+            className="h-[520px] w-full object-cover"
           />
         </div>
       </section>
@@ -116,6 +134,25 @@ export default function TelbatWebsite() {
           <div className="mt-6 grid gap-4 md:grid-cols-3 xl:grid-cols-6">
             {references.map((item) => (
               <div key={item} className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-5 text-center text-sm font-medium text-slate-700">
+                {item}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-slate-50 py-16">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="max-w-3xl">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-red-700">Nos clients</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
+              Des solutions adaptées à chaque environnement
+            </h2>
+          </div>
+
+          <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+            {clientTypes.map((item) => (
+              <div key={item} className="rounded-2xl border border-slate-200 bg-white px-5 py-6 text-center font-medium text-slate-800 shadow-sm">
                 {item}
               </div>
             ))}
@@ -151,13 +188,13 @@ export default function TelbatWebsite() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-red-700">Résidences et villas</p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
-              Sécuriser la maison, la famille et les accès sans complexifier l’usage quotidien
+              Sécurité des résidences et villas
             </h2>
             <p className="mt-6 text-lg leading-8 text-slate-600">
-              Pour une résidence, une villa ou un immeuble, le bon système est celui qui protège réellement les accès, les extérieurs et les points sensibles, tout en restant simple à utiliser au quotidien.
+              Protégez votre maison, votre famille et vos biens avec des systèmes de vidéosurveillance, alarmes intrusion, interphonie et contrôle d’accès adaptés à votre environnement.
             </p>
             <p className="mt-4 text-lg leading-8 text-slate-600">
-              TELBAT installe des caméras, alarmes intrusion, interphones, contrôle d’accès et motorisations d’ouvrants pour renforcer la sécurité des biens et des occupants.
+              TELBAT installe des solutions simples à utiliser, mais réellement efficaces pour surveiller les accès, détecter les intrusions et renforcer la tranquillité au quotidien.
             </p>
           </div>
 
@@ -184,13 +221,13 @@ export default function TelbatWebsite() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-red-700">Entreprises et sites sensibles</p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
-              Superviser, détecter et réagir plus vite sur les bâtiments professionnels
+              Sécurité des entreprises et sites sensibles
             </h2>
             <p className="mt-6 text-lg leading-8 text-slate-600">
-              Pour les entreprises, banques, sites techniques, commerces ou chantiers, la sécurité dépend de la cohérence entre les équipements et de la qualité de supervision.
+              Banques, bureaux, commerces, industries ou chantiers : TELBAT déploie des solutions de sécurité électronique fiables pour contrôler les accès, surveiller les activités et réduire les risques.
             </p>
             <p className="mt-4 text-lg leading-8 text-slate-600">
-              TELBAT met en place des architectures de vidéosurveillance, intrusion, incendie et contrôle d’accès adaptées à vos flux, à vos contraintes d’exploitation et à votre niveau de risque.
+              Nous concevons des architectures adaptées à vos flux, à vos contraintes d’exploitation et au niveau de criticité de votre site, avec une logique de supervision et de réaction plus rapide.
             </p>
           </div>
         </div>
@@ -246,6 +283,37 @@ export default function TelbatWebsite() {
         </div>
       </section>
 
+      <section className="bg-slate-50 py-20">
+        <div className="mx-auto grid max-w-7xl gap-14 px-6 lg:grid-cols-2 lg:items-center">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-red-700">Pourquoi choisir TELBAT ?</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
+              Une approche terrain, technique et orientée résultat
+            </h2>
+            <div className="mt-8 space-y-4">
+              {differentiators.map((item) => (
+                <div key={item} className="rounded-2xl border border-slate-200 bg-white px-5 py-5 text-slate-700 shadow-sm">
+                  {item}
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-red-700">À propos</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
+              Une expertise terrain reconnue
+            </h2>
+            <p className="mt-6 text-lg leading-8 text-slate-600">
+              TELBAT s’appuie sur l’expérience de Serge Mutuaya, ancien prescripteur et Directeur Technique chez Congo Surveillance pendant 5 ans, avec des réalisations sur les plus grandes institutions en RDC.
+            </p>
+            <p className="mt-4 text-lg leading-8 text-slate-600">
+              Cette expérience permet à TELBAT de proposer des installations plus cohérentes, mieux pensées et adaptées aussi bien aux résidences qu’aux bâtiments professionnels et aux sites sensibles.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section id="references" className="bg-slate-950 py-20 text-white">
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl">
@@ -273,10 +341,10 @@ export default function TelbatWebsite() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-red-700">Contact</p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
-              Parlons de votre projet de sécurité électronique
+              Parlons de votre projet
             </h2>
             <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-              Résidence, immeuble, commerce, entreprise, chantier ou site technique : TELBAT vous accompagne de l’étude à la mise en service.
+              Vous avez un besoin en sécurité électronique ? Contactez-nous pour une étude et un devis gratuit. TELBAT vous accompagne pour une résidence, un immeuble, un commerce, une entreprise ou un site technique.
             </p>
           </div>
 
